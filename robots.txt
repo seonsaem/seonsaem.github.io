@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://seonsaem.github.io/sitemap.xml
+Sitemap: https://seonsaem.github.io/toonindex/sitemap.xml
